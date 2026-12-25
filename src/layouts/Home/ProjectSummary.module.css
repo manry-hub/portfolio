@@ -51,6 +51,10 @@
     --textColumnWidth: 40%;
   }
 
+  &[data-swipeable='true'] {
+    touch-action: pan-y;
+  }
+
   @media (--mediaTablet) {
     @nest .summary[data-alternate='true'] & {
       grid-template-columns: 100%;
@@ -269,9 +273,28 @@
     transform: none;
     opacity: 1;
   }
+
+  @media (--mediaTablet) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: var(--spaceM);
+  }
 }
 
 .navButtons {
   display: flex;
   gap: var(--spaceM);
+  flex-shrink: 0;
+
+  @media (--mediaMobile) {
+    gap: var(--spaceXS);
+  }
+}
+
+.navButtons button {
+  touch-action: manipulation;
+  user-select: none;
 }
