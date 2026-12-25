@@ -9,7 +9,7 @@ import { useTheme } from 'components/ThemeProvider';
 import { Transition } from 'components/Transition';
 import { useWindowSize } from 'hooks';
 import dynamic from 'next/dynamic';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { cssProps, media } from 'utils/style';
 import styles from './ProjectSummary.module.css';
 
@@ -33,15 +33,60 @@ export const ProjectSummary = ({
   ...rest
 }) => {
   const [focused, setFocused] = useState(false);
+  const touchStartRef = useRef(null);
   const theme = useTheme();
   const { width } = useWindowSize();
   const titleId = `${id}-title`;
   const isMobile = width <= media.tablet;
+  const hasProjectNav = Boolean(onNext && onPrev && totalProjects > 1);
   const svgOpacity = theme.themeId === 'light' ? 0.7 : 1;
   const displayIndex = currentIndex || index;
   const indexText = displayIndex < 10 ? `0${displayIndex}` : displayIndex;
   const phoneSizes = `(max-width: ${media.tablet}px) 30vw, 20vw`;
   const laptopSizes = `(max-width: ${media.tablet}px) 80vw, 40vw`;
+
+  const handleTouchStart = event => {
+    if (!hasProjectNav || event.touches.length !== 1) return;
+    if (event.target.closest?.('a, button, input, textarea, select')) return;
+
+    const touch = event.touches[0];
+    touchStartRef.current = {
+      x: touch.clientX,
+      y: touch.clientY,
+      time: Date.now(),
+    };
+  };
+
+  const handleTouchEnd = event => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+
+    if (!start || !hasProjectNav || event.changedTouches.length === 0) return;
+
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    const elapsed = Math.max(Date.now() - start.time, 1);
+    const absX = Math.abs(dx);
+    const absY = Math.abs(dy);
+    const velocityX = absX / elapsed;
+
+    // Ignore predominantly vertical swipes so normal page scrolling stays smooth
+    if (absX < absY * 1.2) return;
+
+    // Trigger on distance (48px) OR a fast horizontal flick (24px at >= 0.35px/ms)
+    if (absX < 48 && !(absX >= 24 && velocityX >= 0.35)) return;
+
+    if (dx < 0) {
+      onNext();
+    } else {
+      onPrev();
+    }
+  };
+
+  const handleTouchCancel = () => {
+    touchStartRef.current = null;
+  };
 
   const renderKatakana = (device, visible) => (
     <svg
@@ -88,7 +133,7 @@ export const ProjectSummary = ({
         <Button iconHoverShift href={buttonLink}>
           {buttonText}
         </Button>
-        {onNext && onPrev && totalProjects > 1 && (
+        {hasProjectNav && (
           <div className={styles.navButtons}>
             <Button
               iconOnly
@@ -189,7 +234,13 @@ export const ProjectSummary = ({
       tabIndex={-1}
       {...rest}
     >
-      <div className={styles.content}>
+      <div
+        className={styles.content}
+        data-swipeable={hasProjectNav || undefined}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        onTouchCancel={handleTouchCancel}
+      >
         <Transition in={sectionVisible || focused}>
           {visible => (
             <>
