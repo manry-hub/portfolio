@@ -1,0 +1,188 @@
+{
+  "web": [
+    {
+      "id": "project-1794152419023",
+      "title": "Manufacturing Execution System",
+      "description": "Gin, Oxlint, Microsoft SQL Server, Docker, WebSocket, MQTT, etc.",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/Manufacturing-Execution-System",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/acf543f8-d06c-4ba1-8316-ac27953f926b.webp",
+            "placeholder": "/uploads/acf543f8-d06c-4ba1-8316-ac27953f926b.webp"
+          },
+          {
+            "src": "/uploads/fb77338b-272d-4257-844c-50c1cd8895fc.webp",
+            "placeholder": "/uploads/fb77338b-272d-4257-844c-50c1cd8895fc.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1794154393410",
+      "title": "Warehouse Management System",
+      "description": "Laravel, Filament, OracleDB, Docker, Redis",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/Warehouse-Management-System",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/b142a562-4f17-4153-8e78-0133bb13b10f.webp",
+            "placeholder": "/uploads/b142a562-4f17-4153-8e78-0133bb13b10f.webp"
+          },
+          {
+            "src": "/uploads/bd9a440e-7400-42c1-8022-51ade836faec.webp",
+            "placeholder": "/uploads/bd9a440e-7400-42c1-8022-51ade836faec.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1794154653011",
+      "title": "Quality Management System",
+      "description": "Django, PostgreSQL, Docker, Redis",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/Quality-Management-System",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/99aeffc2-9f91-4acb-a185-cb75013bd3d4.webp",
+            "placeholder": "/uploads/99aeffc2-9f91-4acb-a185-cb75013bd3d4.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1798204057671",
+      "title": "Worksblue (AI Project Blueprint & Agile Execution Platform)",
+      "description": "Nextjs, PostgreSQL, Vercel AI SDK, Docker, Midtrans Payment Gateway",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/worksblue",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/bf1c41e1-1a1d-4579-87ef-552e44dbf27d.webp",
+            "placeholder": "/uploads/bf1c41e1-1a1d-4579-87ef-552e44dbf27d.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1798204404039",
+      "title": "Nawasatya (F&B POS & ERP)",
+      "description": "Nextjs, Go, MariaDB, Redis, Docker",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/Nawasatya",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/ec5a9df4-d80d-4642-8a1b-fae3c0575d76.webp",
+            "placeholder": "/uploads/ec5a9df4-d80d-4642-8a1b-fae3c0575d76.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1794154915564",
+      "title": "Migration & Optimization College Landing Page",
+      "description": "From Wordpress Platform to Codeigniter",
+      "buttonText": "View Website",
+      "buttonLink": "https://stmi.ac.id/",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/4d652ca8-fc53-4a19-8aaf-f6a18905c9b3.webp",
+            "placeholder": "/uploads/4d652ca8-fc53-4a19-8aaf-f6a18905c9b3.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1798204990296",
+      "title": "Cikdewa (Cooking Course Platform)",
+      "description": "Next.js, MariaDB, Midtrans Payment Gateway, Youtube Embed",
+      "buttonText": "View Website",
+      "buttonLink": "cikdewa.com",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/40c5a697-3c88-4e15-a6c1-488d0c15fcbc.webp",
+            "placeholder": "/uploads/40c5a697-3c88-4e15-a6c1-488d0c15fcbc.webp"
+          },
+          {
+            "src": "/uploads/46320f3b-8d71-4026-8472-2eeb10cbbb1d.webp",
+            "placeholder": "/uploads/46320f3b-8d71-4026-8472-2eeb10cbbb1d.webp"
+          }
+        ]
+      }
+    }
+  ],
+  "mobile": [
+    {
+      "id": "project-2",
+      "title": "Driver Safety Detection",
+      "description": "React Native, Google MediaPipe / ML Kit Face Mesh,",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/SafeDrive",
+      "showOnHome": true,
+      "model": {
+        "type": "phone",
+        "alt": "App login screen",
+        "textures": [
+          {
+            "src": "safedriveCamera",
+            "placeholder": "gamestackTexturePlaceholder"
+          },
+          {
+            "src": "safedriveLarge",
+            "placeholder": "gamestackTexture2Placeholder"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1798202852940",
+      "title": "Slide Commander",
+      "description": "Flask, WebSocket, PyAutoGui",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/Slide-Commander",
+      "showOnHome": true,
+      "model": {
+        "type": "phone",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/a94e122d-8609-4c04-95a8-0b3b891cc1a2.webp",
+            "placeholder": "/uploads/a94e122d-8609-4c04-95a8-0b3b891cc1a2.webp"
+          },
+          {
+            "src": "/uploads/797e14ba-351c-455e-8615-b56671146f21.webp",
+            "placeholder": "/uploads/797e14ba-351c-455e-8615-b56671146f21.webp"
+          }
+        ]
+      }
+    }
+  ]
+}
