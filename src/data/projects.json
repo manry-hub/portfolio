@@ -23,6 +23,24 @@
       }
     },
     {
+      "id": "project-1798204057671",
+      "title": "Worksblue (AI Project Blueprint & Agile Execution Platform)",
+      "description": "Nextjs, PostgreSQL, Vercel AI SDK, Docker, Midtrans Payment Gateway",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/worksblue",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/bf1c41e1-1a1d-4579-87ef-552e44dbf27d.webp",
+            "placeholder": "/uploads/bf1c41e1-1a1d-4579-87ef-552e44dbf27d.webp"
+          }
+        ]
+      }
+    },
+    {
       "id": "project-1794154393410",
       "title": "Warehouse Management System",
       "description": "Laravel, Filament, OracleDB, Docker, Redis",
@@ -45,42 +63,6 @@
       }
     },
     {
-      "id": "project-1794154653011",
-      "title": "Quality Management System",
-      "description": "Django, PostgreSQL, Docker, Redis",
-      "buttonText": "View Project",
-      "buttonLink": "https://github.com/manry-hub/Quality-Management-System",
-      "showOnHome": true,
-      "model": {
-        "type": "laptop",
-        "alt": "Project screenshot",
-        "textures": [
-          {
-            "src": "/uploads/99aeffc2-9f91-4acb-a185-cb75013bd3d4.webp",
-            "placeholder": "/uploads/99aeffc2-9f91-4acb-a185-cb75013bd3d4.webp"
-          }
-        ]
-      }
-    },
-    {
-      "id": "project-1798204057671",
-      "title": "Worksblue (AI Project Blueprint & Agile Execution Platform)",
-      "description": "Nextjs, PostgreSQL, Vercel AI SDK, Docker, Midtrans Payment Gateway",
-      "buttonText": "View Project",
-      "buttonLink": "https://github.com/manry-hub/worksblue",
-      "showOnHome": true,
-      "model": {
-        "type": "laptop",
-        "alt": "Project screenshot",
-        "textures": [
-          {
-            "src": "/uploads/bf1c41e1-1a1d-4579-87ef-552e44dbf27d.webp",
-            "placeholder": "/uploads/bf1c41e1-1a1d-4579-87ef-552e44dbf27d.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "project-1798204404039",
       "title": "Nawasatya (F&B POS & ERP)",
       "description": "Nextjs, Go, MariaDB, Redis, Docker",
@@ -94,6 +76,24 @@
           {
             "src": "/uploads/ec5a9df4-d80d-4642-8a1b-fae3c0575d76.webp",
             "placeholder": "/uploads/ec5a9df4-d80d-4642-8a1b-fae3c0575d76.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-1794154653011",
+      "title": "Quality Management System",
+      "description": "Django, PostgreSQL, Docker, Redis",
+      "buttonText": "View Project",
+      "buttonLink": "https://github.com/manry-hub/Quality-Management-System",
+      "showOnHome": true,
+      "model": {
+        "type": "laptop",
+        "alt": "Project screenshot",
+        "textures": [
+          {
+            "src": "/uploads/99aeffc2-9f91-4acb-a185-cb75013bd3d4.webp",
+            "placeholder": "/uploads/99aeffc2-9f91-4acb-a185-cb75013bd3d4.webp"
           }
         ]
       }
